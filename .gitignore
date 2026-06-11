@@ -1,0 +1,7 @@
+# Ignore
+
+myvenv/
+__pycache__/
+*.pyc
+.env
+config.py
